@@ -1,0 +1,3 @@
+This folder is for static assets: images, PDFs, and other binary files.
+- Place images in assets/img/
+- Place PDFs (e.g., cv.pdf) in assets/pdf/

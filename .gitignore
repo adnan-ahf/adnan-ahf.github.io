@@ -1,0 +1,5 @@
+# Ignore generated PDFs and auxiliary LaTeX files
+*.pdf
+*.aux
+*.log
+*.out
